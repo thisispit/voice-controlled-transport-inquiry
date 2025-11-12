@@ -1,0 +1,5 @@
+tkinter
+sqlite3
+speech_recognition>=3.8.1
+pocketsphinx>=0.1.15
+pyaudio>=0.2.11 
